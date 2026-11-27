@@ -6,7 +6,7 @@
 
 | Student deck | Tutor deck | Student handout |
 |---|---|---|
-| [student.html](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/student.html) | [tutor.html](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/tutor.html) | [student.pdf](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/student.pdf?v=56273078) |
+| [student.html](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/student.html) | [tutor.html](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/tutor.html) | [student.pdf](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/student.pdf?v=cde167f3) |
 
 Open both decks in the same browser and enable **Follow student** in the tutor deck to follow the student card.
 
