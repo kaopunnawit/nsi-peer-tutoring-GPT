@@ -6,11 +6,11 @@
 
 | Student deck | Tutor deck | Student handout |
 |---|---|---|
-| [student.html](https://punnawit9285.github.io/nsi-peer-tutoring/student.html) | [tutor.html](https://punnawit9285.github.io/nsi-peer-tutoring/tutor.html) | [student.pdf](https://punnawit9285.github.io/nsi-peer-tutoring/student.pdf?v=583f4208) |
+| [student.html](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/student.html) | [tutor.html](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/tutor.html) | [student.pdf](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/student.pdf?v=56273078) |
 
 Open both decks in the same browser and enable **Follow student** in the tutor deck to follow the student card.
 
-The [390 px review frame](https://punnawit9285.github.io/nsi-peer-tutoring/tools/mobile-preview.html) shows both decks at phone width.
+The [390 px review frame](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/tools/mobile-preview.html) shows both decks at phone width.
 
 ## Sections
 

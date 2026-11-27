@@ -98,11 +98,11 @@ class Renderer:
   from reportlab.graphics.barcode.qr import QrCodeWidget
   from reportlab.graphics.shapes import Drawing
   from reportlab.graphics import renderPDF
-  qr=QrCodeWidget('https://punnawit9285.github.io/nsi-peer-tutoring/')
+  qr=QrCodeWidget('https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/')
   bounds=qr.getBounds();d=Drawing(bounds[2]-bounds[0],bounds[3]-bounds[1]);d.add(qr)
   renderPDF.draw(d,self.c,LEFT,self.y-95)
   self.line('Interactive deck',LEFT+115,self.y-12,10,BLUE,True)
-  self.y=self.p('https://punnawit9285.github.io/nsi-peer-tutoring/',LEFT+115,self.y-20,CW-120,'small')-87
+  self.y=self.p('https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/',LEFT+115,self.y-20,CW-120,'small')-87
   self.line('CONTENTS',LEFT,self.y,9,MUTED,True);self.y-=18
   # Compact 23-row table; references are determined by the first pass.
   self.line('Section',LEFT,self.y,7,MUTED,True)
