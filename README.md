@@ -43,6 +43,7 @@ The [390 px review frame](https://kaopunnawit.github.io/nsi-peer-tutoring-GPT/to
 ## Pages and build
 
 - `index.html` and `student.html`: audience deck; `tutor.html`: second-screen notes; `student.pdf`: A4 handout.
+- **Reset progress** (student deck bar): revealed blanks, answers and your place are kept in the browser; this button clears them all.
 - `dist/deck.html` and `dist/notes.html`: copies with relative `dist/img/` figures.
 - `node check.js` validates IDs, answer indexes, source tags, Thai data keys, and recording scripts.
 - `node build.js all` rebuilds both self-contained HTML pages.
